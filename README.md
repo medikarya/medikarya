@@ -11,23 +11,20 @@ MediKarya is an AI-powered clinical reasoning platform designed to help medical 
 Rather than passively reading static cases, students actively engage in diagnostic thinking through guided interaction.
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-🧩 **How It Works**
+🧩**How It Works**
+
 Students:
-
-🗣 Interact with dynamic AI patients
-
-****❓ Ask clinically relevant questions
-
-****🧪 Order investigations
-
-🧠 Form differential diagnoses
-
-📊 Receive structured reasoning feedback
+1. 🗣 Interact with dynamic AI patients
+2. ❓ Ask clinically relevant questions
+3. 🧪 Order investigations
+4. 🧠 Form differential diagnoses
+5. 📊 Receive structured reasoning feedback
 
 The goal is not information recall.
 The goal is cognitive training.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-🎯 The Problem
+🎯**The Problem**
 
 Early-year medical students often lack real patient exposure.
 
@@ -35,85 +32,71 @@ They understand theory — but struggle with application.
 
 Clinical reasoning is a skill.
 Skills must be trained deliberately.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-🧪 The Solution
+🧪**The Solution**
 
 MediKarya provides:
-
-✔ Structured, validated medical cases
-
-✔ Step-by-step diagnostic interaction
-
-✔ Feedback-driven learning
-
-✔ A scalable digital clinical simulation environment
+1. Structured, validated medical cases
+2. Step-by-step diagnostic interaction
+3. Feedback-driven learning
+4. A scalable digital clinical simulation environment
 
 This is not a chatbot.
 It is a reasoning engine.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-🏗 MVP Status
+🏗**MVP Status**
 
 Currently in active development:
-
-📌 Initial batch of validated cases in progress
-
-🔄 AI conversational logic refinement
-
-👩‍⚕️ Medical student collaboration pipeline established
-
-🧪 Closed beta preparation underway
+1. 📌 Initial batch of validated cases in progress
+2. 🔄 AI conversational logic refinement
+3. 👩‍⚕️ Medical student collaboration pipeline established
+4. 🧪 Closed beta preparation underway
 
 Built lean. Built focused.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-🔬 Case Validation Pipeline
+🔬**Case Validation Pipeline**
 
 Accuracy is non-negotiable.
-
-Case drafted by medical students
-
-Reviewed by senior students / PGs
-
-Expert validation where possible
+1. Case drafted by medical students
+2. Reviewed by senior students / PGs
+3. Expert validation where possible
 
 Quality over quantity. Always.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-🛠 Tech Stack
+🛠**Tech Stack**
 
-Frontend: Next.js / React
+- **Frontend:** Next.js / React
+- **Backend:** Node.js
+- **AI Layer:** LLM-based reasoning engine
+- **Database:** Scalable architecture (finalized during scaling phase)
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-Backend: Node.js
-
-AI Layer: LLM-based reasoning engine
-
-Database: Scalable architecture (finalized during scaling phase)
-
-🌍 Long-Term Vision
+🌍**Long-Term Vision**
 
 MediKarya aims to become:
-
-A standardized clinical reasoning simulator
-
-A global, community-powered case library
-
-A digital companion integrated into medical education systems
+- A standardized clinical reasoning simulator
+- A global, community-powered case library
+- A digital companion integrated into medical education systems
 
 The ambition is large.
 Execution will be disciplined.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-🤝 Contribute
+🤝**Contribute**
 
 Interested in collaborating?
-
-🧑‍⚕️ Medical students (case writing)
-
-🎓 PGs / senior reviewers (validation)
-
-💻 Developers (health-tech engineering)
-
-🧪 Early beta testers
+1. 🧑‍⚕️ Medical students (case writing)
+2. 🎓 PGs / senior reviewers (validation)
+3. 💻 Developers (health-tech engineering)
+4. 🧪 Early beta testers
 
 Let’s build something meaningful.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-👨‍💻 Founder
+👨‍💻**Founder**
 
 Built at the intersection of technology and medical education — driven by the belief that structured reasoning can be engineered.
