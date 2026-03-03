@@ -1,22 +1,24 @@
 🧠 MediKarya
 Training Clinical Minds Through Intelligent Case Simulation
 ----------------------------------------------------------------------------------------------------------------------------------------------
-<p align="center"> <strong>Medicine is not memorization.</strong><br/> It is pattern recognition under uncertainty. </p>
-🚀 Overview
 
+<p align="center"> <strong>Medicine is not memorization.</strong><br/> It is pattern recognition under uncertainty. </p>
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+🚀 Overview
 MediKarya is an AI-powered clinical reasoning platform designed to help medical students think like real clinicians — not just memorize textbooks.
 
 Rather than passively reading static cases, students actively engage in diagnostic thinking through guided interaction.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-🧩 How It Works
-
+🧩 **How It Works**
 Students:
 
 🗣 Interact with dynamic AI patients
 
-❓ Ask clinically relevant questions
+****❓ Ask clinically relevant questions
 
-🧪 Order investigations
+****🧪 Order investigations
 
 🧠 Form differential diagnoses
 
