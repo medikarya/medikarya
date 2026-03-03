@@ -1,58 +1,67 @@
 🧠 MediKarya
 Training Clinical Minds Through Intelligent Case Simulation
-<p align="center"> <b>Medicine is not memorization.</b><br/> It is pattern recognition under uncertainty. </p>
-🚀 The Idea
+----------------------------------------------------------------------------------------------------------------------------------------------
+<p align="center"> <strong>Medicine is not memorization.</strong><br/> It is pattern recognition under uncertainty. </p>
+🚀 Overview
 
-MediKarya is an AI-powered clinical reasoning platform built to help medical students think like real clinicians — not just memorize textbooks.
+MediKarya is an AI-powered clinical reasoning platform designed to help medical students think like real clinicians — not just memorize textbooks.
 
-Instead of passively reading cases, students:
+Rather than passively reading static cases, students actively engage in diagnostic thinking through guided interaction.
 
-Interact with dynamic AI patients
+🧩 How It Works
 
-Ask clinical questions
+Students:
 
-Order investigations
+🗣 Interact with dynamic AI patients
 
-Form differential diagnoses
+❓ Ask clinically relevant questions
 
-Receive structured feedback
+🧪 Order investigations
 
-It simulates the cognitive process of real diagnosis.
+🧠 Form differential diagnoses
+
+📊 Receive structured reasoning feedback
+
+The goal is not information recall.
+The goal is cognitive training.
 
 🎯 The Problem
 
 Early-year medical students often lack real patient exposure.
-They know theory — but struggle with application.
+
+They understand theory — but struggle with application.
 
 Clinical reasoning is a skill.
-And like any skill, it must be trained deliberately.
+Skills must be trained deliberately.
 
 🧪 The Solution
 
 MediKarya provides:
 
 ✔ Structured, validated medical cases
+
 ✔ Step-by-step diagnostic interaction
+
 ✔ Feedback-driven learning
-✔ A scalable digital clinical environment
+
+✔ A scalable digital clinical simulation environment
 
 This is not a chatbot.
-
 It is a reasoning engine.
 
 🏗 MVP Status
 
-Currently in development:
+Currently in active development:
 
-Initial batch of validated cases in progress
+📌 Initial batch of validated cases in progress
 
-AI conversational flow being refined
+🔄 AI conversational logic refinement
 
-Medical student collaboration pipeline established
+👩‍⚕️ Medical student collaboration pipeline established
 
-Closed beta planning underway
+🧪 Closed beta preparation underway
 
-Built lean. Built serious.
+Built lean. Built focused.
 
 🔬 Case Validation Pipeline
 
@@ -69,9 +78,12 @@ Quality over quantity. Always.
 🛠 Tech Stack
 
 Frontend: Next.js / React
+
 Backend: Node.js
-AI Layer: LLM-based clinical reasoning engine
-Database: Scalable architecture (final selection in progress)
+
+AI Layer: LLM-based reasoning engine
+
+Database: Scalable architecture (finalized during scaling phase)
 
 🌍 Long-Term Vision
 
@@ -79,27 +91,27 @@ MediKarya aims to become:
 
 A standardized clinical reasoning simulator
 
-A global case library powered by community and experts
+A global, community-powered case library
 
-A tool integrated into medical education systems
+A digital companion integrated into medical education systems
 
 The ambition is large.
 Execution will be disciplined.
 
-🤝 Collaborate
+🤝 Contribute
 
-If you are:
+Interested in collaborating?
 
-A medical student who wants to write cases
+🧑‍⚕️ Medical students (case writing)
 
-A PG who wants to validate cases
+🎓 PGs / senior reviewers (validation)
 
-A developer interested in health-tech
+💻 Developers (health-tech engineering)
 
-An early beta tester
+🧪 Early beta testers
 
-Let’s build.
+Let’s build something meaningful.
 
 👨‍💻 Founder
 
-Built by a student at the intersection of technology and medical education — driven by the belief that reasoning can be engineered.
+Built at the intersection of technology and medical education — driven by the belief that structured reasoning can be engineered.
